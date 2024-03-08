@@ -1,5 +1,5 @@
 ### Cliente
- <br> Acessa software da Point Labor e realiza um cadastro específico, fornecendo informações pessoais, como : nome, idade, endereço, e-mail, telefone.
+ <br> > Acessa software da Point Labor e realiza um cadastro específico, fornecendo informações pessoais, como : nome, idade, endereço, e-mail, telefone.
  <br> Explora uma variedade de serviços disponíveis pela Point Labor.
  <br> Explora um catálogo de Prestadores de Serviços aptos à realizar o serviço necessário.
  <br> Caso encontre um prestador de serviço desejado, pode solicitar o serviço dele.
