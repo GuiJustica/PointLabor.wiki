@@ -1,9 +1,12 @@
 ## Cliente
- <br> > Acessa software da Point Labor e realiza um cadastro específico, fornecendo informações pessoais.
- <br> > Explora uma variedade de serviços disponíveis pela Point Labor.
- <br> > Explora um catálogo de Prestadores de Serviços aptos à realizar o serviço necessário.
- <br> > Caso encontre um prestador de serviço desejado, pode solicitar o serviço dele.
- <br> > Preenche um formulário com detalhes do serviço como: o que precisa ser feito, o que aconteceu, etc...
+ <br> > Seleciona opção de cadastro ou Login: Acessa software da Point Labor e escolhe entre cadastro ou login. Entrada: Opções (cadastro ou login). Saída: Escolha das opções.
+ <br> > Cadastro. Entrada: Exibe tela de cadastro com dados de preenchimento. Saída: Informações pessoais.
+ <br> > Login. Entrada: Exibe tela de login com e-mail e senha. Saída: E-mail e senha. 
+ <br> > Tela principal do cliente. Entrada: Pool Agendamento de serviço.
+ <br> > Tela principal do aplicativo/site. Entrada: Exibe tipo de serviços. Saída: Escolha do tipo de serviço.
+ <br> > Exibe os P. Serviço do serviço selecionado. Entrada: Prestadores de serviço disponíveis para esse serviço. Saída: Prestador de serviço selecionado.
+ <br> > Preenche um formulário com detalhes do serviço. Entrada: Forms pedindo informações do serviço. Saída: o que precisa ser feito, o que aconteceu, etc.
+ <br> > Recebe resposta. Entrada: Exigências do prestador de serviço. Saída: aceite da proposta.
  <br> > Envia solicitação diretamente ao prestador e aguarda resposta.
  <br> > Recebe resposta do prestador com as suas necessidades, como: orçamento, ferramentas, data.
  <br> > Podendo aceitar ou não a proposta do prestador, em caso afirmativo, manda uma confirmação a ele.
