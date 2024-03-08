@@ -21,3 +21,11 @@ Para Usuários:
     Confiabilidade Garantida: Todos os prestadores de serviços na Point Labor passam por rigorosos processos de seleção, garantindo que você receba serviços de alta qualidade e confiáveis.
 
 Na Point Labor, estamos comprometidos em criar uma comunidade onde as pessoas possam contar com serviços domésticos e pessoais de alta qualidade, sempre com facilidade e praticidade. Junte-se a nós e experimente a revolução na forma como lidamos com as demandas do dia a dia!
+
+
+
+
+
+
+Membros do Grupo:
+Guilherme Marcato Mendes Justiça
