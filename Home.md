@@ -1,4 +1,3 @@
-Bem vindo à Point Labor!
 
 Bem-vindo à Point Labor, a inovadora plataforma que conecta prestadores de serviços caseiros a pessoas que necessitam de suas habilidades! Na Point Labor, estamos transformando a maneira como as tarefas domésticas e serviços pessoais são realizados, proporcionando conveniência, confiabilidade e eficiência.
 Como Funciona:
