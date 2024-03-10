@@ -29,3 +29,4 @@ Na Point Labor, estamos comprometidos em criar uma comunidade onde as pessoas po
 
 Membros do Grupo:
 Guilherme Marcato Mendes Justiça
+IGOR AUGUSTO FIORINI ROSSI
