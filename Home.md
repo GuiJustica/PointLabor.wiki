@@ -1,5 +1,5 @@
 
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/506aa362-ef51-4e94-9f36-cc4a0f563fa9)
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/60d5dc7d-a4e6-43ab-ae21-cb6fcce202db)
 
 Bem-vindo à Point Labor, a inovadora plataforma que conecta prestadores de serviços caseiros a pessoas que necessitam de suas habilidades! Na Point Labor, estamos transformando a maneira como as tarefas domésticas e serviços pessoais são realizados, proporcionando conveniência, confiabilidade e eficiência.
 Como Funciona:
@@ -30,5 +30,5 @@ Na Point Labor, estamos comprometidos em criar uma comunidade onde as pessoas po
 
 
 Membros do Grupo:
-Guilherme Marcato Mendes Justiça
+Guilherme Marcato Mendes Justiça<br>
 IGOR AUGUSTO FIORINI ROSSI
