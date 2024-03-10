@@ -1,5 +1,7 @@
 
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/60d5dc7d-a4e6-43ab-ae21-cb6fcce202db)
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/6cc6324d-0abb-47be-ac3a-b66f15ecb18b)
+
+
 
 Bem-vindo à Point Labor, a inovadora plataforma que conecta prestadores de serviços caseiros a pessoas que necessitam de suas habilidades! Na Point Labor, estamos transformando a maneira como as tarefas domésticas e serviços pessoais são realizados, proporcionando conveniência, confiabilidade e eficiência.
 Como Funciona:
