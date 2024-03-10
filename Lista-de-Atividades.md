@@ -2,7 +2,7 @@
  <br> > Seleciona opção de cadastro ou Login: Acessa software da Point Labor e escolhe entre cadastro ou login.<br>-- Entrada: Opções (cadastro ou login). <br>-- Saída: Escolha da opção.
  <br> > Cadastro.<br>-- Entrada: Exibe tela de cadastro com dados de preenchimento. <br>-- Saída: Informações pessoais.
  <br> > Login.<br>-- Entrada: Exibe tela de login com e-mail e senha. <br>-- Saída: E-mail e senha. 
- <br> > Tela principal do cliente.-- Entrada: Pool Agendamento de serviço.
+ <br> > Tela principal do cliente.<br>-- Entrada: Pool Agendamento de serviço.<br>-- Saída: -
  <br> > Tela principal do aplicativo/site.<br>-- Entrada: Exibe tipo de serviços.<br>-- Saída: Escolha do tipo de serviço.
  <br> > Exibe os P. Serviço do serviço selecionado. <br>-- Entrada: Prestadores de serviço disponíveis para esse serviço. <br>-- Saída: Prestador de serviço selecionado.
  <br> > Preenche um formulário com detalhes do serviço. <br>-- Entrada: Forms pedindo informações do serviço. <br>-- Saída: o que precisa ser feito, o que aconteceu, etc.
