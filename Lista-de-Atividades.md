@@ -1,5 +1,6 @@
 ## Cliente
- <br> > Seleciona opção de cadastro ou Login: Acessa software da Point Labor e escolhe entre cadastro ou login.<br>-- Entrada: Opções (cadastro ou login). <br>-- Saída: Escolha da opção.
+<br> >Seleciona opção de cadastro ou Login: Acessa software da Point Labor e escolhe entre cadastro ou login.
+<br>-- Entrada: Opções (cadastro ou login). <br>-- Saída: Escolha da opção.
  <br> > Cadastro.<br>-- Entrada: Exibe tela de cadastro com dados de preenchimento. <br>-- Saída: Informações pessoais.
  <br> > Login.<br>-- Entrada: Exibe tela de login com e-mail e senha. <br>-- Saída: E-mail e senha. 
  <br> > Tela principal do cliente.<br>-- Entrada: Pool Agendamento de serviço.<br>-- Saída: -
