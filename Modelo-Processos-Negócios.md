@@ -2,6 +2,10 @@
 ![cadastro](https://github.com/GuiJustica/PointLabor/assets/55902652/e6cf333d-4c0f-4259-b5d6-9c2e38b9a0ea)
 
 
+
+
+
+
 ### Login do Cliente / Prestador de Serviço.
 ![login](https://github.com/GuiJustica/PointLabor/assets/55902652/37a7116c-edbb-4e50-bebd-f5472cceda29)
 
