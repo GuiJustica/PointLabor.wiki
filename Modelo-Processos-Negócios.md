@@ -48,7 +48,7 @@ Registra dados<br>
 ### Cliente / Prestador de Serviço<br>
 Insere os dados de Login<br>
 -- Entrada: Preenchimento do e-mail e da senha<br>
--- Saída: Login do Cliente<br>
+-- Saída: Login do Cliente / Prestador de Serviço<br>
 
 ### Point Labor<br>
 Recebe dados<br>
@@ -79,7 +79,40 @@ Recebe pedido de serviço<br>
 Faz a proposta<br>
 -- Entrada: Preenchimento de requisitos do serviço (orçamento/data)<br>
 -- Saída: Envio dos requisitos do serviço para o cliente<br>
+Registra o serviço<br>
+-- Entrada: Recebe a confirmação do cliente<br>
+-- Saída: Registra o serviço completo <br>
 
+## Point Labor<br>
+Faz a revisão e registro<br>
+-- Entrada: Registro do serviço pelo Prestador<br>
+-- Saída: Registro do serviço no sistema<br>
 
 ## Sistema de avaliação do serviço entre Cliente e Prestador.
 ![avaliacao](https://github.com/GuiJustica/PointLabor/assets/55902652/f4c5b128-fe3d-434c-8c79-0c3eef7ab135)
+
+### Cliente<br>
+Avaliação geral por rating de estrela<br>
+-- Entrada: Opção para avaliar por sistema de estrela (0-5)<br>
+-- Saída: Avaliação <br>
+Insere observações adicionais<br>
+-- Entrada: Preenchimento de avaliação adicional, se necessária<br>
+-- Saída: Texto livre sobre a avaliação<br>
+
+### Prestador de Serviço<br>
+Avaliação geral por rating de estrela<br>
+-- Entrada: Opção para avaliar por sistema de estrela (0-5)<br>
+-- Saída: Avaliação <br>
+Insere observações adicionais<br>
+-- Entrada: Preenchimento de avaliação adicional, se necessária<br>
+-- Saída: Texto livre sobre a avaliação<br>
+
+### Point Labor<br>
+Recebe avaliação e registra<br>
+-- Entrada: Avaliação por rating do cliente e do prestador de serviço<br>
+-- Saída: Registro no sistema<br>
+Registro e análise da observação<br>
+-- Entrada: Recebe as observações adicionais das avaliações do cliente ou prestador
+-- Saída: Análise de positividade/negatividade da observação e registro no sistema
+
+
