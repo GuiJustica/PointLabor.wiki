@@ -24,8 +24,8 @@ Registra dados<br>
 ![cadastroP](https://github.com/GuiJustica/PointLabor/assets/55902652/621708e5-f518-4bc8-a968-7b04df6c8812)
 ### Prestador de Serviço
 Insere os dados de cadastro <br>
--- Entrada: entrada para informações pessoais (nome, e-mail, telefone, etc... ) +  informações <br>
--- Saída: preenchimento das informações pessoais (nome, e-mail, telefone, etc... )<br>
+-- Entrada: entrada para informações pessoais (nome, e-mail, telefone, etc... ) +  informações profissionais<br>
+-- Saída: preenchimento das informações pessoais (nome, e-mail, telefone, etc... ) +  informações profissionais<br>
 Confirmação no e-mail<br>
 -- Entrada: Recebe e-mail para confirmar cadastro<br>
 -- Saída: Confirmação do cadastro<br>
@@ -43,10 +43,43 @@ Registra dados<br>
 
 
 ## Login do Cliente / Prestador de Serviço.
-![login](https://github.com/GuiJustica/PointLabor/assets/55902652/37a7116c-edbb-4e50-bebd-f5472cceda29)
+![login](https://github.com/GuiJustica/PointLabor/assets/55902652/70fa259d-fc6e-4682-9e97-94f233113fb5)
+
+### Cliente / Prestador de Serviço<br>
+Insere os dados de Login<br>
+-- Entrada: Preenchimento do e-mail e da senha<br>
+-- Saída: Login do Cliente<br>
+
+### Point Labor<br>
+Recebe dados<br>
+-- Entrada: Dados de e-mail e senha Cliente/Prestador de Serviço<br>
+-- Saída: Permissão ou não para logar<br>
+
 
 ## Sistema de agendamento do serviço entre Cliente e Prestador.
 ![agendamento](https://github.com/GuiJustica/PointLabor/assets/55902652/7a309e8a-73d8-4348-9af9-085e1efac6d7)
+### Cliente<br>
+Escolhe o tipo de serviço<br>
+-- Entrada: opções variadas de tipos de serviço (jardineiro/enfermeiro/etc)<br>
+-- Saída: serviço selecionado<br>
+Escolhe o Prestador de Serviço<br>
+-- Entrada: Prestadores de serviços disponíveis<br>
+-- Saída: Prestador de Serviço escolhido<br>
+Faz solicitação do Serviço<br>
+-- Entrada: Preenchimento de informações sobre o serviço necessário<br>
+-- Saída: Informações sobre o serviço<br>
+Recebe Resposta<br>
+-- Entrada: Proposta do serviço preenchida pelo prestador<br>
+-- Saída: Se aceita ou não a proposta<br>
+
+## Prestador de Serviço<br>
+Recebe pedido de serviço<br>
+-- Entrada: Informações sobre o serviço dada pelo cliente<br>
+-- Saída: se aceita ou não o serviço<br>
+Faz a proposta<br>
+-- Entrada: Preenchimento de requisitos do serviço (orçamento/data)<br>
+-- Saída: Envio dos requisitos do serviço para o cliente<br>
+
 
 ## Sistema de avaliação do serviço entre Cliente e Prestador.
 ![avaliacao](https://github.com/GuiJustica/PointLabor/assets/55902652/f4c5b128-fe3d-434c-8c79-0c3eef7ab135)
