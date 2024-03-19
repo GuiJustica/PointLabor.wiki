@@ -31,10 +31,10 @@ Confirmação no e-mail<br>
 -- Saída: Confirmação do cadastro<br>
 ### Point Labor<br>
 Recebe dados<br>
--- Entrada: Informações do cliente<br>
+-- Entrada: Informações do prestador<br>
 -- Saída: Análise das Informações<br>
 Envia confirmação no e-mail<br>
--- Entrada: Cadastro sem erros do cliente<br>
+-- Entrada: Cadastro sem erros do prestador<br>
 -- Saída: Envia pelo e-mail uma confirmação do cadastro<br>
 Registra dados<br>
 -- Entrada: Informações do cliente e confirmação<br>
