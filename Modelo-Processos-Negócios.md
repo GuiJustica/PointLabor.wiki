@@ -1,5 +1,5 @@
 ## Cadastro do Cliente 
-![cadastroC](https://github.com/GuiJustica/PointLabor/assets/55902652/5ccbba4d-86bc-44f2-8460-1494901f8406)
+![cadastroC](https://github.com/GuiJustica/PointLabor/assets/55902652/977dd945-48b5-4e99-8b5c-af0afb1673cd)
 
 ### Cliente
 Insere os dados de cadastro <br>
@@ -8,9 +8,37 @@ Insere os dados de cadastro <br>
 Confirmação no e-mail<br>
 -- Entrada: Recebe e-mail para confirmar cadastro<br>
 -- Saída: Confirmação do cadastro<br>
-### Point Labor
+### Point Labor<br>
+Recebe dados<br>
+-- Entrada: Informações do cliente<br>
+-- Saída: Análise das Informações<br>
+Envia confirmação no e-mail<br>
+-- Entrada: Cadastro sem erros do cliente<br>
+-- Saída: Envia pelo e-mail uma confirmação do cadastro<br>
+Registra dados<br>
+-- Entrada: Informações do cliente e confirmação<br>
+-- Saída: Registro do cliente no Banco de Dados<br>
+
+
 ## Cadastro do Prestador de Serviço
-![cadastroP](https://github.com/GuiJustica/PointLabor/assets/55902652/e6cf333d-4c0f-4259-b5d6-9c2e38b9a0ea)
+![cadastroP](https://github.com/GuiJustica/PointLabor/assets/55902652/621708e5-f518-4bc8-a968-7b04df6c8812)
+### Prestador de Serviço
+Insere os dados de cadastro <br>
+-- Entrada: entrada para informações pessoais (nome, e-mail, telefone, etc... ) +  informações <br>
+-- Saída: preenchimento das informações pessoais (nome, e-mail, telefone, etc... )<br>
+Confirmação no e-mail<br>
+-- Entrada: Recebe e-mail para confirmar cadastro<br>
+-- Saída: Confirmação do cadastro<br>
+### Point Labor<br>
+Recebe dados<br>
+-- Entrada: Informações do cliente<br>
+-- Saída: Análise das Informações<br>
+Envia confirmação no e-mail<br>
+-- Entrada: Cadastro sem erros do cliente<br>
+-- Saída: Envia pelo e-mail uma confirmação do cadastro<br>
+Registra dados<br>
+-- Entrada: Informações do cliente e confirmação<br>
+-- Saída: Registro do cliente no Banco de Dados<br>
 
 
 
