@@ -89,7 +89,7 @@ Faz a revisão e registro<br>
 -- Saída: Registro do serviço no sistema<br>
 
 ## Sistema de avaliação do serviço entre Cliente e Prestador.
-![avaliacao](https://github.com/GuiJustica/PointLabor/assets/55902652/f4c5b128-fe3d-434c-8c79-0c3eef7ab135)
+![avaliacao](https://github.com/GuiJustica/PointLabor/assets/55902652/41a93c70-5d45-446c-ac72-13b9f6b45f0c)
 
 ### Cliente<br>
 Avaliação geral por rating de estrela<br>
@@ -112,7 +112,7 @@ Recebe avaliação e registra<br>
 -- Entrada: Avaliação por rating do cliente e do prestador de serviço<br>
 -- Saída: Registro no sistema<br>
 Registro e análise da observação<br>
--- Entrada: Recebe as observações adicionais das avaliações do cliente ou prestador
--- Saída: Análise de positividade/negatividade da observação e registro no sistema
+-- Entrada: Recebe as observações adicionais das avaliações do cliente ou prestador<br>
+-- Saída: Análise de positividade/negatividade da observação e registro no sistema<br>
 
 
