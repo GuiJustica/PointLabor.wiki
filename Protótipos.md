@@ -4,9 +4,7 @@
 
 
 
-## Tela de Login
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/bfc0e921-d3bb-4e5b-b394-b595a5677b5a)
-<br>Feito por Igor.
+
 
 ## Tela escolher cadastro
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/a81e6643-74b0-497e-96ab-f0d16a277644)
@@ -21,6 +19,12 @@
 
 ## Tela cadastro do Prestador do Serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/afaee100-7dfd-42d1-975e-f5f9e4a2d0f8)
+<br>Feito por Igor.
+
+
+
+## Tela de Login
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/bfc0e921-d3bb-4e5b-b394-b595a5677b5a)
 <br>Feito por Igor.
 
 ## Tela Principal logada
