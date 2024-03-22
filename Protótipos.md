@@ -23,8 +23,11 @@
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/afaee100-7dfd-42d1-975e-f5f9e4a2d0f8)
 <br>Feito por Igor.
 
+## Tela Principal logada
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/003e5ffb-dfa3-412a-8d62-ef28f379ce11)
+<br>Feito por Guilherme.
 ## Tela dos Prestadores de Serviço da Jardinagem
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/fb94980f-5366-4b53-aaa6-3f6fc88756e1)
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/e6e9c53d-b16e-45a5-8e17-107ddd4c3511)
 <br>Feito por Guilherme.
 
 ## Tela do Cliente descrever o serviço
@@ -52,5 +55,5 @@
 
 
 ## Tela do Prestador avaliar o serviço
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/aaf7d4e6-486b-4a21-a02b-76a410ba5438)
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/89eb6d5e-406f-4f0e-8101-8616f9c9f201)
 <br>Feito por Igor.
