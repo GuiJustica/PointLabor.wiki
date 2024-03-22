@@ -4,8 +4,6 @@
 
 
 
-
-
 ## Tela escolher cadastro
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/a81e6643-74b0-497e-96ab-f0d16a277644)
 <br>Feito por Igor.
@@ -14,6 +12,10 @@
 
 ## Tela cadastro do cliente
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/63ae7f24-284b-4708-843d-00332ad9dc6b)
+<br>Feito por Igor.
+
+## Tela escolher cadastro
+![image](https://github.com/GuiJustica/PointLabor/assets/55902652/a81e6643-74b0-497e-96ab-f0d16a277644)
 <br>Feito por Igor.
 
 
