@@ -53,4 +53,4 @@ Feito por Igor.
 
 ## Tela do Prestador avaliar o serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/aaf7d4e6-486b-4a21-a02b-76a410ba5438)
-Feito por iGOR.
+Feito por Igor.
