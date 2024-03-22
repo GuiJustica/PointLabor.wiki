@@ -35,7 +35,7 @@
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/9298cd91-2326-4340-abbc-d8598f134fda)
 
 
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/ef4e24b5-cf50-481d-aee6-26e8996a37ef)
+
 
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/07c62bd6-6f60-4dcc-9f35-670cf7f23206)
 
