@@ -33,7 +33,7 @@
 
 
 
-## Tela do Prestador analisar o pedido 
+## Tela do cliente analisar o pedido 
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/9298cd91-2326-4340-abbc-d8598f134fda)
 
 
