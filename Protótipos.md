@@ -1,56 +1,56 @@
 ## Tela Principal
 ![home](https://github.com/GuiJustica/PointLabor/assets/55902652/19b52e73-fd02-42dc-bb60-43bb5d877c3f)
-Feito por Guilherme.
+<br>Feito por Guilherme.
 
 
 
 ## Tela de Login
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/bfc0e921-d3bb-4e5b-b394-b595a5677b5a)
-Feito por Igor.
+<br>Feito por Igor.
 
 ## Tela escolher cadastro
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/a81e6643-74b0-497e-96ab-f0d16a277644)
-Feito por Igor.
+<br>Feito por Igor.
 
 
 
 ## Tela cadastro do cliente
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/63ae7f24-284b-4708-843d-00332ad9dc6b)
-Feito por Igor.
+<br>Feito por Igor.
 
 
 ## Tela cadastro do Prestador do Serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/afaee100-7dfd-42d1-975e-f5f9e4a2d0f8)
-Feito por Igor.
+<br>Feito por Igor.
 
 ## Tela dos Prestadores de Serviço da Jardinagem
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/fb94980f-5366-4b53-aaa6-3f6fc88756e1)
-Feito por Guilherme.
+<br>Feito por Guilherme.
 
 ## Tela do Cliente descrever o serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/1d207c93-fc9b-47d5-bab2-11b186827b41)
 
-Feito por Guilherme.
+<br>Feito por Guilherme.
 
 
 ## Tela do prestador ver a proposta e encaminhar outra
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/c6af97c0-b5c7-4fb5-8ce9-2b79e099218b)
-Feito por Guilherme.
+<br>Feito por Guilherme.
 
 
 ## Tela do cliente analisar o pedido 
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/9298cd91-2326-4340-abbc-d8598f134fda)
-Feito por Guilherme.
+<br>Feito por Guilherme.
 
 
 
 ## Tela do Cliente avaliar o serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/07c62bd6-6f60-4dcc-9f35-670cf7f23206)
-Feito por Igor.
+<br>Feito por Igor.
 
 
 
 
 ## Tela do Prestador avaliar o serviço
 ![image](https://github.com/GuiJustica/PointLabor/assets/55902652/aaf7d4e6-486b-4a21-a02b-76a410ba5438)
-Feito por Igor.
+<br>Feito por Igor.
