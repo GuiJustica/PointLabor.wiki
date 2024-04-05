@@ -27,7 +27,7 @@ Para Usuários:
 Na Point Labor, estamos comprometidos em criar uma comunidade onde as pessoas possam contar com serviços domésticos e pessoais de alta qualidade, sempre com facilidade e praticidade. Junte-se a nós e experimente a revolução na forma como lidamos com as demandas do dia a dia!
 
 
-
+a
 
 
 
