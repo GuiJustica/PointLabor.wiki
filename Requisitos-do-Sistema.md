@@ -16,4 +16,4 @@ RFO1 -> Ser multiplataforma e todas as telas devem funcionar em até 7 segundos.
 RFO2 -> Ser organizado e de fácil entendimento para o usuário.<br>
 RFO3 -> Ter uma implementação em html e css para organização e design em frontend e em javascript para desenvolvimento backend.<br>
 RFO4 -> Ter disponibilidade 24/7 com pausa para manutenção semanal, se necessário.<br>
-
+RFO4 -> Ser hospedado no Google Cloud Host.<br>
