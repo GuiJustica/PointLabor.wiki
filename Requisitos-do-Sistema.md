@@ -1,7 +1,7 @@
 # Requisitos Funcionais<br>
 ## O Sistema deve:<br>
 RFO1 -> Cadastrar os dados do cliente/prestador de serviço.<br>
-RFO2 -> Solicitar os dados para login e verifica-los.<br>
+RFO2 -> Solicitar os dados para login e verificá-los.<br>
 RFO3 -> Apresentar os Serviços disponibilizados pela Point Labor para os clientes.<br>
 RFO4 -> Apresentar os Prestadores de Serviços do serviço selecionado pelo cliente.<br>
 RFO5 -> Apresentar, com prioridade, os Prestadores de Serviços bem avaliados.<br>
@@ -23,7 +23,6 @@ RFO3 -> Permitir agendamento apenas com login feito.<br>
 RFO4 -> Ter disponibilidade 24/7 com pausa para manutenção semanal, se necessário.<br>
 <br>
 # Stackholders<br>
--> Cliente.(Realizando o cadastro e solicitação do serviço)<br>
--> Prestador de serviço.(Realizando o cadastro e se registrando e realizando os serviços)<br>
--> Desenvolvedores.(Realizando a manutenção das plataformas e atualização do sistema)<br>
--> Google Cloud Host.(Realizando a hospedagem do site)<br>
+-> Cliente.(Realizar os concertos/necessidades de sua casa)<br>
+-> Prestador de serviço.(Podendo ter uma renda extra com suas habilidades)<br>
+-> Desenvolvedores.(Crescimento da empresa para crescimento profissional)<br>
