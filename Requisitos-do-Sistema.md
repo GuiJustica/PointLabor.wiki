@@ -7,7 +7,7 @@ RFO4 -> Apresentar os Prestadores de Serviços do serviço selecionado pelo clie
 RFO5 -> Apresentar, com prioridade, os Prestadores de Serviços bem avaliados.<br>
 RFO6 -> Acompanhar o agendamento de um serviço entre cliente e prestador.<br>
 RFO7 -> Registrar os serviços marcados para os clientes e prestadores.<br>
-RFO8 -> Solicitar uma avaliação para o cliente e para o prestador.<br>
+RFO8 -> Solicitar uma avaliação para o cliente e para o prestador em relação ao serviço.<br>
 RFO9 -> Modificar a avaliação geral do cliente e do prestador.<br>
 <br>
 # Requisitos não Funcionais<br>
@@ -18,12 +18,12 @@ RFO2 -> Ter uma implementação em html e css para organização e design em fro
 RFO3 -> Ser hospedado no Google Cloud Host.<br>
 ### -Restrições de qualidade:<br>
 RFO1 -> Ser multiplataforma.<br>
-RFO2 -> Todas as telas devem funcionar em até 7 segundos.<br>
+RFO2 -> Todas as telas devem responder em até 7 segundos.<br>
 RFO3 -> Permitir agendamento apenas com login feito.<br>
 RFO4 -> Ter disponibilidade 24/7 com pausa para manutenção semanal, se necessário.<br>
 <br>
 # Stackholders<br>
--> Cliente.<br>
--> Prestador de serviço.<br>
--> Desenvolvedores.<br>
--> Google Cloud Host.<br>
+-> Cliente.(Realizando o cadastro e solicitação do serviço)<br>
+-> Prestador de serviço.(Realizando o cadastro e se registrando e realizando os serviços)<br>
+-> Desenvolvedores.(Realizando a manutenção das plataformas e atualização do sistema)<br>
+-> Google Cloud Host.(Realizando a hospedagem do site)<br>
