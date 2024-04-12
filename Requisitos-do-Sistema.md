@@ -21,3 +21,9 @@ RFO1 -> Ser multiplataforma.<br>
 RFO2 -> Todas as telas devem funcionar em até 7 segundos.<br>
 RFO3 -> Permitir agendamento apenas com login feito.<br>
 RFO4 -> Ter disponibilidade 24/7 com pausa para manutenção semanal, se necessário.<br>
+<br>
+# Stackholders<br>
+-> Cliente<br>
+-> Prestador de serviço<br>
+-> Desenvolvedores<br>
+-> Google Cloud Host<br>
