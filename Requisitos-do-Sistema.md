@@ -14,7 +14,7 @@ RFO9 -> Modificar a avaliação geral do cliente e do prestador.<br>
 ## O Sistema deve:<br>
 ### -Restrições técnicas:<br>
 RF01 -> Usar como base de dados o postgress<br>
-RFO2 -> Ter uma implementação em html e css para organização e design em frontend e em javascript para desenvolvimento backend.<br>
+RFO2 -> Ter uma implementação em html e css para organização e design em frontend e em javascript para backend.<br>
 RFO3 -> Ser hospedado no Google Cloud Host.<br>
 ### -Restrições de qualidade:<br>
 RFO1 -> Ser multiplataforma.<br>
