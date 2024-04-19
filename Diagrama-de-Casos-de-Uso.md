@@ -1,3 +1,4 @@
-### Diagrama de Uso
+### Diagrama de Casos de Uso
 
-![casos2 drawio](https://github.com/GuiJustica/PointLabor/assets/55902652/53b40fd2-0a14-4a04-b13f-d831c6ec8aa1)
+![casos3 drawio](https://github.com/GuiJustica/PointLabor/assets/55902652/98cf985c-775c-43f8-abb6-ce4bd0b274b5)
+
