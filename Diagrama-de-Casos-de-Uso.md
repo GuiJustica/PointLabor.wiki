@@ -1,2 +1,2 @@
 ### Diagrama de Uso
-![image](https://github.com/GuiJustica/PointLabor/assets/55902652/042aab56-0c49-4234-9e8c-9a9bd57a6eca)
+![CASOS drawio](https://github.com/GuiJustica/PointLabor/assets/55902652/5b201cce-326e-4174-a30b-7b90830f1618)
