@@ -90,22 +90,36 @@ Fluxo de Exceção: 2e1.1 O Cliente não preenche o formulário corretamente<br>
 
 
 Identificaçao:UC-05 - Negociar Serviço<br>
-Função:<br>
-Atores:<br>
-Pré-condição:<br>
-Pós-condição:<br>
-Fluxo Principal:<br>
-Fluxo Alternativo:<br>
-Fluxo de Exceção:<br>
-UC-06 - Realizar Avaliação<br>
-Identificaçao:<br>
-Função:<br>
-Atores:<br>
-Pré-condição:<br>
-Pós-condição:<br>
-Fluxo Principal:<br>
-Fluxo Alternativo:<br>
-Fluxo de Exceção:<br>
+Função: Negociação do serviço entre Cliente e Prestador.<br>
+Atores: Cliente e Prestador<br>
+Pré-condição: Ambos estarem logados<br>
+Pós-condição: Não Há<br>
+Fluxo Principal: 1. Prestador recebe a proposta enviado pelo cliente (passo 4 do UC-04 - Solicitar Serviço)<br>
+2. Prestador analisa e encaminha uma contraproposta ao Cliente.<br>
+3. Cliente analisa e confirma a proposta do Prestador.<br>
+4. O Sistema recebe a confirmação do serviço e cadastra no sistema.<br>
+5. Cliente e Prestador realizam suas partes combinadas.<br>
+Fluxo Alternativo: Não Há<br>
+Fluxo de Exceção:2e.1. Prestador recusa proposta<br>
+2e.1.2. Solicitação finalizada.<br>
+3e.1 Cliente recusa proposta<br>
+3e.1.2 Solicitação finalizada.<br>
+
+
+
+
+Identificaçao: UC-06 - Realizar Avaliação<br>
+Função: Avaliar o serviço realizado<br>
+Atores: Cliente e Prestador de Serviço<br>
+Pré-condição: Ambos devem estar logados<br>
+Pós-condição:Não Há<br>
+Fluxo Principal:1. O Sistema disponibiliza um formulário aos Usuário.<br>
+2. Cliente e Prestador preenchem o formulário com suas devidas avaliações.<br>
+2.1 Cliente e Prestador podem  realizar uma observação mais detalhada sobre o serviço em geral.<br>
+3. Cliente e Prestador confirmam e enviam a avaliação ao Sistema.
+Fluxo Alternativo:Não Há.<br>
+Fluxo de Exceção: 2e.1 Ambos podem não avaliar o serviço realizado.<br>
+
 
 
 
