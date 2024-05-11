@@ -1,5 +1,3 @@
-
-
 | Identificação | UC-01 Realizar Cadastro |
 | Função | Realizar o cadastro no sistema |
 | Atores | Clientes / Prestadores de Serviços |
@@ -21,7 +19,9 @@
 | Fluxo de Exceção |4e1.2. O Sistema informa que os dados do usuário não são permitidos.|
 | Fluxo de Exceção |4e1.3. O Usuário corrige os dados.|
 | Fluxo de Exceção |4e1.4. Retorna ao passo 4 do Fluxo Principal.|
-| --------------------------------------------------------------------------------------------------------------|
+
+
+
 | Identificação |  UC-02 - Logar |
 | Função | Conceder acesso ao usuário ao site/aplicativo |
 | Atores | Cliente/Prestadores de Serviços |
