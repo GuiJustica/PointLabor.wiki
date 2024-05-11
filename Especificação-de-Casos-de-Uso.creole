@@ -37,3 +37,75 @@
 | Fluxo de Exceção | 4e1. O Sistema informa que as credenciais estão erradas |
 | Fluxo de Exceção | 4e1.1.1. O Usuário corrige os dados das credenciais|
 | Fluxo de Exceção | 4e1.1.2. Retornar ao passo 4 do Fluxo Principal |
+
+
+
+
+
+| Identificação | UC-03 – Consultar Serviços |
+| Função | Consultar Serviços Disponíveis |
+| Atores | Cliente |
+| Pré-Condição | O Cliente deve estar logado |
+| Pós-Condição | Selecionar um prestador de serviço |
+| Fluxo Principal | 1.O Cliente abre a página principal. |
+| Fluxo Principal | 2.O Sistema exibe todos os tipos de serviços disponíveis. |
+| Fluxo Principal | 3.O Cliente seleciona o tipo de serviço que necessita. |
+| Fluxo Principal | 4.O Sistema exibe todos os prestadores de serviços disponíveis do serviço selecionado. |
+| Fluxo Principal | 5.O Cliente consulta e seleciona um prestador de serviço. |
+| Fluxo Principal | 6.0 O Sistema exibe as informações do prestador selecionado.|
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | 6e.01 – Cliente não se interessa pelo prestador de serviço consultado. |
+| Fluxo de Exceção | 6e.02 – Sistema retorna ao passo 4 do fluxo principal. |
+
+
+
+| Identificação | UC-04 - Solicitar Serviço |
+| Função | Solicitar um serviço para o prestador. |
+| Atores | Cliente |
+| Pré-Condição | O Cliente deve estar logado. |
+| Pós-Condição | Não há. |
+| Fluxo Principal |  1. O Sistema requisita um formulário com as informações do serviço. |
+| Fluxo Principal | 2. O Cliente preenche o formulário com os detalhes do serviço. |
+| Fluxo Principal | 3. O Sistema verifica o formulário.|
+| Fluxo Principal | 4. O Cliente envia proposta ao Prestador de Serviço escolhido. |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  Não há |
+| Fluxo de Exceção | 2e1.1 O Cliente não preenche o formulário corretamente |
+| Fluxo de Exceção | 3e1.2. O Sistema impede o envio das especificações, informando ao cliente que o formulário está errado. |
+| Fluxo de Exceção | 3e1.2. O Cliente corrige o formulário. |
+| Fluxo de Exceção |3.1.3. Retorna ao passo 4 do Fluxo Principal.|
+
+| Identificação |  |
+| Função |  |
+| Atores |  |
+| Pré-Condição |  |
+| Pós-Condição |  |
+| Fluxo Principal |  |
+| Fluxo Principal |  |
+| Fluxo Principal |  |
+| Fluxo Principal |  |
+| Fluxo Principal |  |
+| Fluxo Alternativo |  |
+| Fluxo Alternativo |  | 
+| Fluxo de Exceção |  |
+| Fluxo de Exceção |  |
+| Fluxo de Exceção |  |
+
+| Identificação | UC-06 – Realizar Avaliação |
+| Função | Avaliar o serviço realizado de modo geral |
+| Atores | Cliente e Prestador de Serviço |
+| Pré-Condição | 1. Ambos devem estar logados. |
+| Pré-Condição | 2. O Serviço precisa ser finalizado. |
+| Pós-Condição | Rating do cliente e prestador de serviços atualizados.  |
+| Fluxo Principal | 1.O Cliente e o Prestador confirmam o fim do serviço. |
+| Fluxo Principal | 2.O Sistema exibe um formulário para preenchimento de avaliação. |
+| Fluxo Principal | 3.O Cliente e o Prestador preenchem um formulário de acordo com sua avaliação do serviço em geral através de um sistema de rating. |
+| Fluxo Principal | 4.O Sistema verifica se os campos foram preenchidos. |
+| Fluxo Principal | 5.O Cliente e o Prestador confirmam e enviam sua avaliação para o Sistema. |
+| Fluxo Principal | O Sistema atualiza os ratings.|
+| Fluxo Alternativo | Não Há |
+| Fluxo de Exceção | 2e.1    -Ambos podem não avaliar o serviço. |
+| Fluxo de Exceção | 4e.2    -Caso um campo deixa de ser marcado. |
+| Fluxo de Exceção | 4e.2.1 -O Sistema informa ao Usuário o preenchimento incorreto. |
+| Fluxo de Exceção | 4e.2.2 -O Usuário corrige o campo.|
+| Fluxo de Exceção | 4e.2.3 -Retorna ao passo 3 do Fluxo Principal.|
