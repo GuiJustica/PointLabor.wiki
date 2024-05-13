@@ -1,8 +1,8 @@
 -----------------------------------
-## Cadastro do Cliente 
+## Cadastro do Cliente<br>
 ![cadastroC](https://github.com/GuiJustica/PointLabor/assets/55902652/977dd945-48b5-4e99-8b5c-af0afb1673cd)
 ### Cliente
-Insere os dados de cadastro <br>
+Insere os dados de cadastro<br>
 -- Entrada: entrada para informações pessoais (nome, e-mail, telefone, etc... )<br>
 -- Saída: preenchimento das informações pessoais (nome, e-mail, telefone, etc... )<br>
 Confirmação no e-mail<br>
