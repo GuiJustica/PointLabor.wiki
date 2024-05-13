@@ -23,6 +23,6 @@ RF03 -> Permitir agendamento apenas com login feito.<br>
 RF04 -> Ter disponibilidade 24/7 com pausa para manutenção semanal, se necessário.<br>
 <br>
 # Stackholders<br>
--> Cliente.(Realizar os concertos/necessidades de sua casa)<br>
--> Prestador de serviço.(Podendo ter uma renda extra com suas habilidades)<br>
--> Desenvolvedores.(Crescimento da empresa para crescimento profissional)<br>
+-> Cliente (Realizar os concertos/necessidades de sua casa)<br>
+-> Prestador de serviço (Podendo ter uma renda extra com suas habilidades)<br>
+-> Desenvolvedores (Crescimento da empresa para crescimento profissional)<br>
