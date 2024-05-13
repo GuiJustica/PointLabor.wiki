@@ -11,7 +11,7 @@ RF08 -> Solicitar uma avaliação para o cliente e para o prestador em relação
 RF09 -> Modificar a avaliação geral do cliente e do prestador.<br>
 <br>
 # Requisitos não Funcionais<br>
-### O Sistema deve:<br>
+## O Sistema deve:<br>
 ### -Restrições técnicas:<br>
 RF01 -> Usar como base de dados o postgress<br>
 RF02 -> Ter uma implementação em html e css para organização e design em frontend e em javascript para backend.<br>
