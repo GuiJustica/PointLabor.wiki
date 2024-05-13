@@ -11,14 +11,14 @@
 | Fluxo Principal | 6. -O Usuário confirma a solicitação no e-mail.|
 | Fluxo Principal | 7. -O Sistema recebe e autoriza o uso do usuário ao software.|
 | Fluxo Alternativo | 3a1.1 -O Usuário informa os dados a partir da conta Google.|
-| Fluxo Alternativo| 3a1.2 -Retorna ao passo 4 do Fluxo Principal.|
+| Fluxo Alternativo | 3a1.2 -Retorna ao passo 4 do Fluxo Principal.|
 | Fluxo de Exceção | 3e1.1 -O Usuário não preenche todos os campos requisitado.|
-| Fluxo de Exceção |3e1.2 -O Sistema informa que os dados não foram completamente preenchidos.|
-| Fluxo de Exceção |3.1.3 -Retorna ao passo 2 do Fluxo Principal.|
-| Fluxo de Exceção |4e1.1 -O Usuário preenche os dados incorretamente (e-mail inexistente e/ou senha muito fraca).|
-| Fluxo de Exceção |4e1.2 -O Sistema informa que os dados do usuário não são permitidos.|
-| Fluxo de Exceção |4e1.3 -O Usuário corrige os dados.|
-| Fluxo de Exceção |4e1.4 -Retorna ao passo 4 do Fluxo Principal.|
+| Fluxo de Exceção | 3e1.2 -O Sistema informa que os dados não foram completamente preenchidos.|
+| Fluxo de Exceção | 3.1.3 -Retorna ao passo 2 do Fluxo Principal.|
+| Fluxo de Exceção | 4e1.1 -O Usuário preenche os dados incorretamente (e-mail inexistente e/ou senha muito fraca).|
+| Fluxo de Exceção | 4e1.2 -O Sistema informa que os dados do usuário não são permitidos.|
+| Fluxo de Exceção | 4e1.3 -O Usuário corrige os dados.|
+| Fluxo de Exceção | 4e1.4 -Retorna ao passo 4 do Fluxo Principal.|
 
 
 
@@ -32,11 +32,11 @@
 | Fluxo Principal | 3. -O Usuário informa o e-mail ou cpf e sua senha.|
 | Fluxo Principal | 4. -O Sistema verifica se os dados informados constam no sistema.|
 | Fluxo Principal | 5. -O Sistema concede acesso ao Usuário.|
-| Fluxo Alternativo | 3a2.1. -O Cliente acessa o sistema pela conta Google. |
-| Fluxo Alternativo | 3a2.2 -Retorna ao passo 4 do Fluxo Principal. | 
-| Fluxo de Exceção | 4e1. -O Sistema informa que as credenciais estão erradas. |
-| Fluxo de Exceção | 4e1.1.1. -O Usuário corrige os dados das credenciais.|
-| Fluxo de Exceção | 4e1.1.2 -Retornar ao passo 4 do Fluxo Principal. |
+| Fluxo Alternativo | 3a.1 -O Cliente acessa o sistema pela conta Google. |
+| Fluxo Alternativo | 3a.2 -Retorna ao passo 4 do Fluxo Principal. | 
+| Fluxo de Exceção | 4e.1   -O Sistema informa que as credenciais estão erradas. |
+| Fluxo de Exceção | 4e.1.2 -O Usuário corrige os dados das credenciais.|
+| Fluxo de Exceção | 4e.1.3 -Retornar ao passo 4 do Fluxo Principal. |
 
 
 
@@ -54,8 +54,8 @@
 | Fluxo Principal | 5. -O Cliente consulta e seleciona um prestador de serviço. |
 | Fluxo Principal | 6. -O Sistema exibe as informações do prestador selecionado.|
 | Fluxo Alternativo | Não há |
-| Fluxo de Exceção | 6e.01 –Cliente não se interessa pelo prestador de serviço consultado. |
-| Fluxo de Exceção | 6e.02 –Sistema retorna ao passo 4 do fluxo principal. |
+| Fluxo de Exceção | 6e.1 –Cliente não se interessa pelo prestador de serviço consultado. |
+| Fluxo de Exceção | 6e.2 –Sistema retorna ao passo 4 do fluxo principal. |
 
 
 
@@ -70,10 +70,10 @@
 | Fluxo Principal | 3. -Cliente preenche o formulário e envia para o sistema.|
 | Fluxo Principal | 4. -Sistema verifica e salva o formulário. |
 | Fluxo Alternativo | Não há |
-| Fluxo de Exceção | 3e.1 -Cliente não preenche todos os dados do formulário. |
-| Fluxo de Exceção | 3e.2 -Cliente preenche novamente os dados. |
-| Fluxo de Exceção | 3e.3 -Sistema confirma o preenchimento correto.|
-| Fluxo de Exceção | 3e.1.3 -Retorna ao passo 4 do Fluxo Principal.|
+| Fluxo de Exceção | 3e.1   -Cliente não preenche todos os dados do formulário. |
+| Fluxo de Exceção | 3e.2   -Cliente preenche novamente os dados. |
+| Fluxo de Exceção | 3e.3   -Sistema confirma o preenchimento correto.|
+| Fluxo de Exceção | 3e.3.1 -Retorna ao passo 4 do Fluxo Principal.|
 
 | Identificação | UC-05 – Negociar serviço. |
 | Função | Cliente e Prestador de Serviço negociarem valor, data e o que há de ser feito. |
