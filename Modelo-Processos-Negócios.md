@@ -1,6 +1,6 @@
+-----------------------------------
 ## Cadastro do Cliente 
 ![cadastroC](https://github.com/GuiJustica/PointLabor/assets/55902652/977dd945-48b5-4e99-8b5c-af0afb1673cd)
-
 ### Cliente
 Insere os dados de cadastro <br>
 -- Entrada: entrada para informações pessoais (nome, e-mail, telefone, etc... )<br>
@@ -19,7 +19,7 @@ Registra dados<br>
 -- Entrada: Informações do cliente e confirmação<br>
 -- Saída: Registro do cliente no Banco de Dados<br>
 
-
+-----------------------------------
 ## Cadastro do Prestador de Serviço
 ![cadastroP](https://github.com/GuiJustica/PointLabor/assets/55902652/621708e5-f518-4bc8-a968-7b04df6c8812)
 ### Prestador de Serviço
@@ -41,7 +41,7 @@ Registra dados<br>
 -- Saída: Registro do cliente no Banco de Dados<br>
 
 
-
+-----------------------------------
 ## Login do Cliente / Prestador de Serviço.
 ![login](https://github.com/GuiJustica/PointLabor/assets/55902652/70fa259d-fc6e-4682-9e97-94f233113fb5)
 
@@ -55,7 +55,7 @@ Recebe dados<br>
 -- Entrada: Dados de e-mail e senha Cliente/Prestador de Serviço<br>
 -- Saída: Permissão ou não para logar<br>
 
-
+----------------------------------
 ## Sistema de agendamento do serviço entre Cliente e Prestador.
 ![agendamento](https://github.com/GuiJustica/PointLabor/assets/55902652/7a309e8a-73d8-4348-9af9-085e1efac6d7)
 ### Cliente<br>
@@ -72,7 +72,7 @@ Recebe Resposta<br>
 -- Entrada: Proposta do serviço preenchida pelo prestador<br>
 -- Saída: Se aceita ou não a proposta<br>
 
-## Prestador de Serviço<br>
+### Prestador de Serviço<br>
 Recebe pedido de serviço<br>
 -- Entrada: Informações sobre o serviço dada pelo cliente<br>
 -- Saída: se aceita ou não o serviço<br>
@@ -82,12 +82,16 @@ Faz a proposta<br>
 Registra o serviço<br>
 -- Entrada: Recebe a confirmação do cliente<br>
 -- Saída: Registra o serviço completo <br>
-
-## Point Labor<br>
+### Point Labor<br>
 Faz a revisão e registro<br>
 -- Entrada: Registro do serviço pelo Prestador<br>
 -- Saída: Registro do serviço no sistema<br>
 
+
+
+
+
+----------------------------------
 ## Sistema de avaliação do serviço entre Cliente e Prestador.
 ![avaliacao](https://github.com/GuiJustica/PointLabor/assets/55902652/41a93c70-5d45-446c-ac72-13b9f6b45f0c)
 
