@@ -1,5 +1,5 @@
 # Requisitos Funcionais<br>
-## O Sistema deve:<br>
+### O Sistema deve:<br>
 RF01 -> Cadastrar os dados do cliente/prestador de serviço.<br>
 RF02 -> Solicitar os dados para login e verificá-los.<br>
 RF03 -> Apresentar os Serviços disponibilizados pela Point Labor para os clientes.<br>
