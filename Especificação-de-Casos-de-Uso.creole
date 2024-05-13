@@ -59,8 +59,8 @@
 
 
 
-| Identificação | UC-04 – Solicitar serviço. |
-| Função | Cliente solicitar um serviço exclusivo para um dos prestadores de serviço cadastrados. |
+| Identificação | UC-04 – Solicitar serviço |
+| Função | Cliente solicitar um serviço exclusivo para um dos prestadores de serviço cadastrados |
 | Atores | Cliente |
 | Pré-Condição | 1. -O Cliente deve estar logado. |
 | Pré-Condição | 2. -O Cliente ter selecionado um prestador de serviço. |
@@ -75,9 +75,9 @@
 | Fluxo de Exceção | 3e.3   -Sistema confirma o preenchimento correto.|
 | Fluxo de Exceção | 3e.3.1 -Retorna ao passo 4 do Fluxo Principal.|
 
-| Identificação | UC-05 – Negociar serviço. |
-| Função | Cliente e Prestador de Serviço negociarem valor, data e o que há de ser feito. |
-| Atores | Cliente e Prestador de Serviço. |
+| Identificação | UC-05 – Negociar serviço |
+| Função | Cliente e Prestador de Serviço negociarem valor, data e o que há de ser feito |
+| Atores | Cliente e Prestador de Serviço |
 | Pré-Condição | Ter uma solicitação de serviço |
 | Pós-Condição |  Não Há |
 | Fluxo Principal | 1. -Prestador de serviço analisa o pedido do cliente e aceita o pedido. |
@@ -106,7 +106,7 @@
 | Pós-Condição | Rating do cliente e prestador de serviços atualizados.  |
 | Fluxo Principal | 1. -O Cliente e o Prestador confirmam o fim do serviço. |
 | Fluxo Principal | 2. -O Sistema exibe um formulário para preenchimento de avaliação. |
-| Fluxo Principal | 3. -O Cliente e o Prestador preenchem um formulário de acordo com sua avaliação do serviço em geral através de um sistema de rating. |
+| Fluxo Principal | 3. -O Cliente e o Prestador preenchem um formulário de acordo com sua avaliação do serviço geral através de um sistema de rating. |
 | Fluxo Principal | 4. -O Sistema verifica se os campos foram preenchidos. |
 | Fluxo Principal | 5. -O Cliente e o Prestador confirmam e enviam sua avaliação para o Sistema. |
 | Fluxo Principal | 6. -O Sistema atualiza os ratings.|
