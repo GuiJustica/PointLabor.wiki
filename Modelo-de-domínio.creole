@@ -1,6 +1,6 @@
 {{https://github.com/GuiJustica/PointLabor/assets/55902652/5ffe48cc-4620-4c43-a02e-6ab2f774cc1b|  }}
 
-| **Classe** | **Descrição **|
+| **Classe** | **Descrição** |
 | Conta | A classe Conta é responsável por armazenar as informações relacionadas ao email e senha do Cliente. A Conta possui Prestador de serviço. A Conta possui Cliente |
 | Cliente | A classe Cliente é responsável por armazenar o nome, CPF, email e endereço de cada usuário. O Cliente solicita Serviços. O Cliente possui Conta. |
 | Prestador de serviço | A classe Prestador de serviço é responsável por armazenar o nome, CPF, email e tipo de serviço do profissional. O Prestador de serviço realiza Serviços. O Prestador de serviço solicita Necessidades. O Prestador de serviço possui Conta. |
