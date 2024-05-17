@@ -2,8 +2,8 @@
 
 | **Classe** | **Descrição **|
 | Conta | A classe Conta é responsável por armazenar as informações relacionadas ao email e senha do Cliente. A Conta possui Prestador de serviço. A Conta possui Cliente |
-| Função | Realizar o cadastro no sistema |
-| Atores | Clientes / Prestadores de Serviços |
-| Pré-Condição | Para o Prestador de Serviço é necessário uma comprovação de trabalho |
-| Pós-Condição | Salvar os dados informados pelos usuários, permitindo acesso aos serviços da Point Labor |
-| Fluxo Principal | 1. -Usuário solicita o cadastro como Cliente ou Prestador.|
+| Cliente | A classe Cliente é responsável por armazenar o nome, CPF, email e endereço de cada usuário. O Cliente solicita Serviços. O Cliente possui Conta. |
+| Prestador de serviço | A classe Prestador de serviço é responsável por armazenar o nome, CPF, email e tipo de serviço do profissional. O Prestador de serviço realiza Serviços. O Prestador de serviço solicita Necessidades. O Prestador de serviço possui Conta. |
+| Serviço | A classe Serviço  é responsável por armazenar o local, especificação e imagem do serviço solicitado. Serviço pode possuir Avaliação. Serviço possui Necessidades. Serviço é solicitado por Cliente. Serviço é realizado por Prestador de serviço. |
+| Necessidades | A classe Necessidades é responsável por armazenar a data, ferramentas e orçamento do serviço solicitado. Necessidades possui Serviço. Necessidades é solicitado por Prestador de serviço. |
+| Avaliação | A classe Avaliação é responsável por armazenar a nota do cliente, nota do prestador, comentários e imagem do serviço realizado. Avaliação possui Serviço. |
